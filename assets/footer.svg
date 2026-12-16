@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" width="100%" height="100" role="img" aria-label="Footer">
+  <defs>
+    <linearGradient id="ftrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="48%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <clipPath id="ftrClip">
+      <path d="M 0 38 L 1000 4 L 1000 100 L 0 100 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ftrClip)">
+    <rect width="1000" height="100" fill="url(#ftrGrad)"/>
+    <text x="500" y="72" text-anchor="middle" fill="#E0F2FE" fill-opacity="0.85" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="500" letter-spacing="1.5">
+      OPEN TO DATA ANALYST OPPORTUNITIES  •  LET'S CONNECT
+    </text>
+  </g>
+</svg>

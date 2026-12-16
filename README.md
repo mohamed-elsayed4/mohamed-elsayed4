@@ -1,5 +1,5 @@
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0f172a,55:1d4ed8,100:06b6d4&height=210&section=header&text=Mohamed%20Elsayed&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20BI%20%26%20Analytics%20Storyteller&descSize=18&descAlignY=58" width="100%" alt="Mohamed Elsayed Header"/>
+<img src="./assets/header.svg" width="100%" alt="Mohamed Elsayed Header"/>
 
 <!-- Dynamic Typing Tagline -->
 <p align="center">
@@ -84,4 +84,4 @@
 </p>
 
 <!-- Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:06b6d4,55:1d4ed8,100:0f172a&height=100&section=footer" width="100%" alt="Footer"/>
+<img src="./assets/footer.svg" width="100%" alt="Footer"/>
