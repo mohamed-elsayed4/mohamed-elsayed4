@@ -64,6 +64,7 @@
 
 | Project | Key Business Questions & Impact | Tools |
 | :--- | :--- | :---: |
+| [**Forbes 2022 Billionaires Analytics Dashboard**](https://github.com/mohamed-elsayed4/forbes-billionaires-powerbi) | Analyzed **2,668 global billionaires ($12.71T combined net worth)** across countries, industries, demographics, and self-made wealth with a custom **Luxury Gold & Charcoal** Power BI theme. | `Power BI` · `DAX` · `Data Viz` |
 | [**E-commerce Sales & Customer Analytics Dashboard**](https://github.com/mohamed-elsayed4/ecommerce-data-analytics-excel) | Analyzed **2,400 orders ($649K revenue)** across 13 weeks with **9 Pivot Tables**, **3 synced Slicers**, dynamic `GETPIVOTDATA` heatmap, and actionable channel & fulfillment recommendations. | `Excel` · `Pivot Tables` · `KPIs` |
 | [**Project 1**](https://github.com/mohamed-elsayed4/project-1) | Data analysis & exploration repository. | `Data Analytics` |
 
