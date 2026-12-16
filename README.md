@@ -78,9 +78,9 @@
 
 <br/>
 
-<!-- Contribution Activity Graph -->
+<!-- Data Analytics Pipeline SVG -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamed-elsayed4&bg_color=0f172a&color=38bdf8&line=06b6d4&point=ffffff&area=true&area_color=1d4ed8&hide_border=true" width="100%" alt="Mohamed Elsayed Contribution Graph"/>
+  <img src="./assets/analytics-pulse.svg" width="100%" alt="Mohamed Elsayed Data Analytics Pipeline"/>
 </p>
 
 <!-- Footer Banner -->
