@@ -64,7 +64,6 @@
 
 | Project | Key Business Questions & Impact | Tools |
 | :--- | :--- | :---: |
-| [**New Horizon Academy – End-to-End BI & Data Warehouse**](https://github.com/mohamed-elsayed4/new-horizon-bi-analytics) | Built a full **OLTP → SSIS ETL → SQL Server Star Schema DW → Power BI** pipeline from a FastAPI ERP, tracking branch revenue, attendance rates, and exam pass progression across CEFR levels. | `SQL Server` · `SSIS` · `Power BI` · `FastAPI` |
 | [**Forbes 2022 Billionaires Analytics Dashboard**](https://github.com/mohamed-elsayed4/forbes-billionaires-powerbi) | Analyzed **2,668 global billionaires ($12.71T combined net worth)** across countries, industries, demographics, and self-made wealth with a custom **Luxury Gold & Charcoal** Power BI theme. | `Power BI` · `DAX` · `Data Viz` |
 | [**E-commerce Sales & Customer Analytics Dashboard**](https://github.com/mohamed-elsayed4/ecommerce-data-analytics-excel) | Analyzed **2,400 orders ($649K revenue)** across 13 weeks with **9 Pivot Tables**, **3 synced Slicers**, dynamic `GETPIVOTDATA` heatmap, and actionable channel & fulfillment recommendations. | `Excel` · `Pivot Tables` · `KPIs` |
 
